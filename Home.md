@@ -20,6 +20,7 @@ Go to the Configuration section and click Search at the top of the page. As a re
 ![image](https://github.com/parineh/SCATS_Connection/assets/88362316/a98433e2-bb92-4be6-8e47-75e57b150563)
 
 And it shows:
+
 ![image](https://github.com/parineh/SCATS_Connection/assets/88362316/15d4370d-5b07-4314-99dc-00779fc2e372)
 
 
