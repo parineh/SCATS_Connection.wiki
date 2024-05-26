@@ -12,7 +12,9 @@ Connect the MOXA to the controller and the network.
 
 Step 3 – Configuring MOXA:
 Install the NPORT software on the server. This software is used for configuring the MOXA device.
+
 Open NPORT:
+
 ![image](https://github.com/parineh/SCATS_Connection/assets/88362316/db11430c-5e29-46a6-8a47-5dcf5dd9e2a8)
 
 Go to the Configuration section and click Search at the top of the page. As a result, the network-connected MOXA is identified and added to the list by clicking OK or after a timeout:
