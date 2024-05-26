@@ -1,4 +1,5 @@
-Introduction:
+# Introduction:
+
 This document is about setting up the SCATS network. It is assumed that the reader is familiar with the installation process of SCATS.
 
 Work Plan:
