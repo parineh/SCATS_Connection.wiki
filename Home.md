@@ -29,24 +29,30 @@ And it shows:
 
 Now, by clicking on each identified MOXA, we enter its configuration page. In this page, there are multiple tabs, but we only change the specified settings.
 First, go to the Network tab:
+
 ![image](https://github.com/parineh/SCATS_Connection/assets/88362316/b8bfdcf6-f5c1-4c7a-a0ce-7c4e6c963518)
 
 In the first field, you can change the device's IP address. Here, we changed the device's old IP, which was 192.168.127.254, to the new desired IP, 192.168.2.250.
 
 Next, go to the Serial tab and click on the desired MOXA. To modify the Serial setting parameters, you need to select the Modify option (check it):
+
 ![image](https://github.com/parineh/SCATS_Connection/assets/88362316/e10eec32-2e00-42c3-9885-3d153e84c6f0)
 
 In this window, set the Baud rate parameter to 300; other options remain unchanged. You can also assign a virtual name (Alias name) to the port. Close this window by clicking OK. These changes are made to establish communication between MOXA and the controller.
+
 ![image](https://github.com/parineh/SCATS_Connection/assets/88362316/6562fb02-77ff-4790-8929-a69b24029659)
 
 Now, go to the Com Mapping section. Here, you can add the desired MOXA to the list by clicking the Add button:
+
 ![image](https://github.com/parineh/SCATS_Connection/assets/88362316/84adbb44-3327-45bc-8d48-2046faaab07d)
 
 Click OK to add this MOXA to the list. Then, by clicking on its name in the Com Mapping section, make changes in two tabs in the new window.
 This means that we want NPORT to map any data received from IP 192.168.2.250 to the desired COM port. Also, configure the Baud rate settings for the chosen port.
+
 ![image](https://github.com/parineh/SCATS_Connection/assets/88362316/98205216-0098-4901-8ca3-f80ac6aeb304)
 
 First, in the Basic setting tab, specify the COM port number:
+
 ![image](https://github.com/parineh/SCATS_Connection/assets/88362316/1a633454-cb2e-4b1a-a717-4c38959d27ce)
 
 This port and the baud rate value, set in the next section, will be used in SCATS Access software as the input data port and baud rate. Next, in the Serial setting tab, set the Baud rate value:
