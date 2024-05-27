@@ -2,16 +2,16 @@
 
 This document is about setting up the SCATS network. It is assumed that the reader is familiar with the installation process of SCATS.
 
-Work Plan:
+## Work Plan:
 We aim to establish communication between the controller and the server, on which the Central Manager and Region software are installed. Then, we will connect to the controller using client computers with SCATS Access software installed.
 
-Step 1 – Preparing SCATS on the Server:
+### Step 1 – Preparing SCATS on the Server:
 In the first step, install the SCATS Central Manager and SCATS Region programs on the server computer.
 
-Step 2 – Connecting the MOXA Hardware:
+### Step 2 – Connecting the MOXA Hardware:
 Connect the MOXA to the controller and the network.
 
-Step 3 – Configuring MOXA:
+### Step 3 – Configuring MOXA:
 Install the NPORT software on the server. This software is used for configuring the MOXA device.
 
 Open NPORT:
@@ -61,10 +61,10 @@ This port and the baud rate value, set in the next section, will be used in SCAT
 
 Then, select Apply to save the settings.
 
-Step 4:
+### Step 4:
 Next, install SCATS Access on the USER computers.
 
-Step 5:
+### Step 5:
 In the next step, turn on the controller and connect MOXA to it, with the other end of MOXA connected to the network.
 Install the NPORT software on the SERVER and configure it. The IP addresses of the receivers should be registered on the server.
 In the SCATS software, change the IP addresses of the Region and Central Manager in SCATS Access.
